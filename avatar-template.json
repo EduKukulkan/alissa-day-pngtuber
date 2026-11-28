@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 1024,
+    "height": 1024
+  },
+  "reference": "master.png",
+  "source_art_size": [
+    193,
+    202
+  ],
+  "art_box": [
+    23,
+    0,
+    978,
+    1024
+  ],
+  "anchors_px": {
+    "left_eye": [
+      418,
+      520
+    ],
+    "right_eye": [
+      686,
+      510
+    ],
+    "mouth": [
+      567,
+      644
+    ]
+  },
+  "layer_order": [
+    "base",
+    "outfit_back",
+    "face",
+    "outfit_front",
+    "accessories"
+  ],
+  "notes": "Plantilla provisional escalada de la ilustración existente. No es un modelo Live2D ni un vestidor todavía. Cada capa futura debe compartir lienzo y posición."
+}
